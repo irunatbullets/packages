@@ -2,7 +2,7 @@
 
 Name:           bluetui
 Version:        0.8.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        TUI for managing Bluetooth on Linux
 
 License:        GPL-3.0-only
